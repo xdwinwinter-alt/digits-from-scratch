@@ -6,6 +6,8 @@ re-implemented in plain JavaScript so the model runs in the browser with no serv
 
 **[Try the demo](https://xdwinwinter-alt.github.io/digits-from-scratch/)**
 
+![Drawing a 7 in the browser demo and seeing the model's prediction](preview.jpg)
+
 ## Results
 
 | | |

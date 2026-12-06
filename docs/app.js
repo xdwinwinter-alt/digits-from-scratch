@@ -57,7 +57,11 @@ pad.addEventListener('pointerdown', (event) => {
   event.preventDefault();
   drawing = true;
   lastPoint = toPadPoint(event);
-  pad.setPointerCapture(event.pointerId);
+  try {
+    pad.setPointerCapture(event.pointerId);
+  } catch {
+    // Some inputs (and synthetic events) have no capturable pointer; drawing still works.
+  }
   dot(lastPoint);
   schedule();
 });
