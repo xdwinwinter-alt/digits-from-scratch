@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digits from scratch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Digits from scratch</h1>
+      <p class="sub">
+        A 784 &rarr; 128 &rarr; 10 network trained with hand-written backprop.
+        Draw a digit. Everything below runs in your browser with no server.
+      </p>
+    </header>
+
+    <section class="board">
+      <div class="pad-wrap">
+        <canvas id="pad" width="280" height="280" aria-label="Drawing area"></canvas>
+        <div class="pad-actions">
+          <button id="clear" type="button">Clear</button>
+          <span id="status" class="status">loading model&hellip;</span>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>What the model sees</h2>
+        <canvas id="preview" width="28" height="28" aria-label="28 by 28 model input"></canvas>
+
+        <h2>Prediction</h2>
+        <ol id="results" class="results"></ol>
+      </div>
+    </section>
+
+    <footer>
+      <a href="https://github.com/xdwinwinter-alt/digits-from-scratch">source and training code</a>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
