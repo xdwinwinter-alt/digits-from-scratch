@@ -5,6 +5,7 @@
 ![Test accuracy](https://img.shields.io/badge/test%20accuracy-97.87%25-brightgreen)
 ![Parameters](https://img.shields.io/badge/parameters-101%2C770-informational)
 ![License](https://img.shields.io/badge/license-MIT-blue)
+![CI](https://github.com/xdwinwinter-alt/digits-from-scratch/actions/workflows/verify.yml/badge.svg)
 
 A two-layer neural network that reads handwritten digits, written from scratch in
 NumPy — no PyTorch, no TensorFlow, no autograd. The trained weights are then
