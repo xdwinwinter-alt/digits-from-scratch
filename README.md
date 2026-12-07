@@ -1,5 +1,11 @@
 # digits-from-scratch
 
+![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-only-013243?logo=numpy&logoColor=white)
+![Test accuracy](https://img.shields.io/badge/test%20accuracy-97.87%25-brightgreen)
+![Parameters](https://img.shields.io/badge/parameters-101%2C770-informational)
+![License](https://img.shields.io/badge/license-MIT-blue)
+
 A two-layer neural network that reads handwritten digits, written from scratch in
 NumPy — no PyTorch, no TensorFlow, no autograd. The trained weights are then
 re-implemented in plain JavaScript so the model runs in the browser with no server.
