@@ -1,0 +1,27 @@
+name: verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Train one epoch and check the score
+        run: |
+          python train.py --epochs 1 --out /tmp/model.npz --export-json /tmp/weights.json | tee /tmp/log.txt
+          ACC=$(grep -oE 'final test accuracy: [0-9.]+' /tmp/log.txt | grep -oE '[0-9.]+')
+          echo "accuracy=$ACC"
+          awk -v a="$ACC" 'BEGIN { if (a < 0.90) { print "accuracy too low"; exit 1 } }'
